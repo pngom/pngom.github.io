@@ -76,6 +76,16 @@ body{
     background-color: #F8F8F8
 }
 
+#Profile img {
+    width: 150px;
+    height: 150px;
+    padding: 7px;
+    box-sizing: border-box;
+    object-fit: cover;
+    background: #fff;
+    border: 1px solid #d5d5d5;
+}
+
 /************************************************************************/
 /*  Bio section
 /************************************************************************/
@@ -95,7 +105,7 @@ body{
 /************************************************************************/
 .w3-container{
     grid-column: 1 / 4;
-    grid-row: 3 / 4;
+    grid-row: 4 / 5;
     display: grid;
     display: inline-block;
 }
@@ -119,8 +129,18 @@ body{
 
 #projects{
     grid-column: 1 / 4;
-    grid-row: 4 / 5;
+    grid-row: 3 / 4;
     display: grid;
+}
+
+.project-cover {
+    background-image: url('images/rfp-rag-discovery.png');
+    background-position: center;
+    background-size: cover;
+}
+
+.project-cover-sec {
+    background-image: url('images/sec-cik-matcher.png');
 }
 
 
@@ -139,6 +159,29 @@ footer {
   grid-row: 5 / 6;
   display: grid;
   text-align: center;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    display: block;
+  }
+
+  #Profile,
+  #bio {
+    display: block;
+    margin: 0;
+    padding: 1.5rem;
+    text-align: center;
+  }
+
+  #bio {
+    text-align: left;
+  }
+
+  .w3-card-4 {
+    float: none;
+    width: 100% !important;
+  }
 }
 
 /*

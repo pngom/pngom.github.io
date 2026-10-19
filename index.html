@@ -48,6 +48,10 @@
 							<a class="nav-link active" aria-current="page" href="#">ABOUT</a>
 							</li> 
 
+							<li class="nav-item">
+							    <a class="nav-link" href="#projects">PROJECTS</a>
+							</li>
+
 							<li class="nav-item dropdown">
 							<a class="nav-link dropdown-toggle" href="#ResumeSection" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
 								RESUME
@@ -57,10 +61,6 @@
 								<li><a class="dropdown-item" href="#Profexperience">Professional Experience</a></li>
 								<li><a class="dropdown-item" href="#Academicexperience">Academic Experience</a></li>
 							</ul>
-							</li>
-
-							<li class="nav-item">
-							    <a class="nav-link" href="#projects">PROJECTS</a>
 							</li>
 
 							<li class="nav-item">
@@ -85,23 +85,14 @@
 <!-- Bio section aligned with Profile-->
 			<div id="bio">
                 <h3>About me</h3>
-				I am a data scientist with over 20 years consulting experience helping businesses solve strategic and operational issues. 
-				I currently work for <a href="https://www.faegredrinker.com" target="_blank" style="color: #212529">Faegre Drinker</a>, an international top 50 American law firm.<br>
+				I am a data scientist with over 20 years consulting experience helping businesses solve strategic and operational issues.<br>
 				<br>
 				I was born in Senegal where I received the first part of my schooling ending with a Bachelor of Science in Statistics. I moved to the United States to further my education culminating with a Master of Science in Statistics and PhD in Economics at the University of Connecticut, Storrs, CT.
 				<br>
 				<br>
-				I started my professional career in Senegal as a Research and Teaching Assistant at ENEA (National School of Applied Economics), Dakar. After my graduate studies, I spent over 20 years in management consulting working for Mercer Management Consulting followed by Marakon Associates / Charles River Associates. 
+				In my spare time, among other activities, I like to challenge myself intellectually by learning new things, play and coach soccer and go hiking.
 				<br>
 				<br>
-				In my spare time, among other activities, I like to:<br>
-				<ul class="funtimeactivities">
-					<li>play and watch soccer and coach little kids</li>
-					<li>enjoy nature: camping and hiking</li>
-					<li>spend time with close friends</li>
-					<li>learn new things: currently I am into full stack web development and the Arabic language</li>
-				  </ul> 
-				
 				I am fluent in English, French and Wolof.
 
 			</div>
@@ -149,7 +140,7 @@
 			  <li>Data Science</li>
 			  <li>Market Research</li>
 			  <li>Strategy Analytics</li>
-			  <li>Software: SQL, PYTHON, JUPYTER, R, SAS, POWERBI, TABLEAU, MATLAB, AWS, GIT, SAWTOOTH, SPSS, JAVASCRIPT, HTML/CSS</li>
+			  <li>Software: SQL, PYTHON, JUPYTER, R, SAS, POWERBI, TABLEAU, MATLAB, DATABRICKS, SNOWFLAKE, AZURE, AMAZON AWS, GIT/GITHUB, SAWTOOTH, SPSS, JAVASCRIPT, HTML/CSS</li>
 			  <li>Language: English (fluent), French (fluent), Wolof (native)</li>
 			</ul>  
 		</div>
@@ -258,9 +249,48 @@
 				 <div class="featured-carousel owl-carousel">
 						<div class="item">
 							<div class="blog-entry">
-							   <a href="#" class="block-20 d-flex align-items-start" style="background-image: url('images/PacmanFactoryOutput.png');"> </a>
+							   <a href="https://pngom-rfp-discovery.streamlit.app/" target="_blank" rel="noopener noreferrer" class="block-20 d-flex align-items-start project-cover project-cover-rfp" aria-label="Open RFP/Proposal discovery using RAG"></a>
 							    <div class="text border border-top-0 p-4">
-								    <h3 class="heading"><a href="#">Pacmen Factory</a></h3>
+								    <h3 class="heading"><a href="https://pngom-rfp-discovery.streamlit.app/" target="_blank" rel="noopener noreferrer">RFP/Proposal discovery using RAG</a></h3>
+								    <p>AI app built inside a VS Code Docker Dev multi-container.</p>
+									<div class="d-flex align-items-center mt-4">
+										<p class="mb-0"><a href="https://pngom-rfp-discovery.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open App <span class="ion-ios-arrow-round-forward"></span></a></p>
+									</div>
+							   </div>
+							</div>
+						</div>
+
+						<div class="item">
+							<div class="blog-entry">
+							   <a href="https://sec-cik-matcher-pylhewkfpu4ovaxg2y6waw.streamlit.app/" target="_blank" rel="noopener noreferrer" class="block-20 d-flex align-items-start project-cover project-cover-sec" aria-label="Open Company names as messy. SEC identifiers should not be"></a>
+							    <div class="text border border-top-0 p-4">
+								    <h3 class="heading"><a href="https://sec-cik-matcher-pylhewkfpu4ovaxg2y6waw.streamlit.app/" target="_blank" rel="noopener noreferrer">Company names as messy. SEC identifiers should not be</a></h3>
+								    <p>Web app that matches company names from a CSV or Excel file to SEC CIK numbers, then returns a clean downloadable file.</p>
+									<div class="d-flex align-items-center mt-4">
+										<p class="mb-0"><a href="https://sec-cik-matcher-pylhewkfpu4ovaxg2y6waw.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open App <span class="ion-ios-arrow-round-forward"></span></a></p>
+									</div>
+							   </div>
+							</div>
+						</div>
+
+						<div class="item">
+							<div class="blog-entry">
+				               <a href="https://github.com/pngom/Real-Time-Bus-Tracker" target="_blank" rel="noopener noreferrer" class="block-20 d-flex align-items-start" style="background-image: url('images/Busesonmap.png');" aria-label="Open Real Time Bus Tracker repository"></a>
+				               <div class="text border border-top-0 p-4">
+									<h3 class="heading"><a href="https://github.com/pngom/Real-Time-Bus-Tracker" target="_blank" rel="noopener noreferrer">Real Time Bus Tracker</a></h3>
+									<p>Use Javascript and HTML/CSS to create a real-time bus tracker. The data is fetched real-time using the Massachusetts Bay Transportation Authority (MBTA) API portal. Buses are tracked on the map by calling Google Maps API.</p>
+									<div class="d-flex align-items-center mt-4">
+										<p class="mb-0"><a href="https://github.com/pngom/Real-Time-Bus-Tracker" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Repo <span class="ion-ios-arrow-round-forward"></span></a></p>
+								    </div>
+							    </div>
+							</div>
+						</div>
+
+						<div class="item">
+							<div class="blog-entry">
+							   <a href="https://github.com/pngom/Pacmen-Factory-Exercise" target="_blank" rel="noopener noreferrer" class="block-20 d-flex align-items-start" style="background-image: url('images/PacmanFactoryOutput.png');" aria-label="Open Pacmen Factory repository"></a>
+							    <div class="text border border-top-0 p-4">
+								    <h3 class="heading"><a href="https://github.com/pngom/Pacmen-Factory-Exercise" target="_blank" rel="noopener noreferrer">Pacmen Factory</a></h3>
 								    <p>Use Javascript and HTML/CSS to create a game with lots of PacMan, all moving around freely with their mouth opened and closed, bouncing of both the vertical and horizontal walls. The user can add as many PacMan as she wants.</p>
 									<div class="d-flex align-items-center mt-4">
 										<p class="mb-0"><a href="https://github.com/pngom/Pacmen-Factory-Exercise" class="btn btn-primary">GitHub Repo <span class="ion-ios-arrow-round-forward"></span></a></p>
@@ -271,9 +301,9 @@
 
 					   <div class="item">
 							<div class="blog-entry">
-				               <a href="#" class="block-20 d-flex align-items-start" style="background-image: url('images/Eyes.png');"> </a>
+				               <a href="https://github.com/pngom/Eye-Exercise" target="_blank" rel="noopener noreferrer" class="block-20 d-flex align-items-start" style="background-image: url('images/Eyes.png');" aria-label="Open Eye exercise repository"></a>
 								<div class="text border border-top-0 p-4">
-									<h3 class="heading"><a href="#">Eye exercise</a></h3>
+									<h3 class="heading"><a href="https://github.com/pngom/Eye-Exercise" target="_blank" rel="noopener noreferrer">Eye exercise</a></h3>
 									<p>Use Javascript and HTML/CSS to create two eyes and make them follow the movement of the mouse synchronously.</p>
 									<div class="d-flex align-items-center mt-4">
 										<p class="mb-0"><a href="https://github.com/pngom/Eye-Exercise" class="btn btn-primary">GitHub Repo <span class="ion-ios-arrow-round-forward"></span></a></p>
@@ -282,18 +312,6 @@
 							</div>
 						</div>
 
-						<div class="item">
-							<div class="blog-entry">
-				               <a href="#" class="block-20 d-flex align-items-start" style="background-image: url('images/Busesonmap.png');"></a>
-				               <div class="text border border-top-0 p-4">
-									<h3 class="heading"><a href="#">Real Time Bus Tracker</a></h3>
-									<p>Use Javascript and HTML/CSS to create a real-time bus tracker. The data is fetched real-time using the Massachusetts Bay Transportation Authority (MBTA) API portal. Buses are tracked on the map by calling Google Maps API.</p>
-									<div class="d-flex align-items-center mt-4">
-										<p class="mb-0"><a href="https://github.com/pngom/Real-Time-Bus-Tracker" class="btn btn-primary">GitHub Repo <span class="ion-ios-arrow-round-forward"></span></a></p>
-								    </div>
-							    </div>
-							</div>
-						</div>
 
 
 					</div>
