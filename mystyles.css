@@ -81,7 +81,7 @@ body{
     height: 150px;
     padding: 7px;
     box-sizing: border-box;
-    object-fit: cover;
+    object-fit: contain;
     background: #fff;
     border: 1px solid #d5d5d5;
 }
