@@ -165,6 +165,10 @@ body{
     background-size: cover;
 }
 
+.project-cover-sql {
+    background-image: url('images/law-firm-sql-agent.png');
+}
+
 .project-cover-sec {
     background-image: url('images/sec-cik-matcher.png');
 }
