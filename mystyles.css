@@ -124,13 +124,39 @@ body{
 }
 
 /************************************************************************/
-/*  Projects section: carousel */
+/*  Projects section: static tile grid */
 /************************************************************************/
 
 #projects{
     grid-column: 1 / 4;
     grid-row: 3 / 4;
     display: grid;
+}
+
+#projects .project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.875rem;
+}
+
+#projects .item,
+#projects .blog-entry {
+    height: 100%;
+}
+
+#projects .blog-entry {
+    display: flex;
+    flex-direction: column;
+}
+
+#projects .blog-entry .text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+#projects .blog-entry .mt-4 {
+    margin-top: auto !important;
 }
 
 .project-cover {
@@ -181,6 +207,10 @@ footer {
   .w3-card-4 {
     float: none;
     width: 100% !important;
+  }
+
+  #projects .project-grid {
+    grid-template-columns: 1fr;
   }
 }
 
